@@ -1,0 +1,4 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+#include "Generated.xcconfig"
+// Sign embedded CocoaPods frameworks in sequence to avoid Keychain failures.
+COCOAPODS_PARALLEL_CODE_SIGN = false
